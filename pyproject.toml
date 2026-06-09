@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solstice-dataforge-samples"
+version = "0.1.0"
+description = "Public Solstice DataForge sample datasets and release tooling."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Solstice AI Studio" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["services*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

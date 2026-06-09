@@ -1,0 +1,243 @@
+{
+  "title": "Solstice Frontier Robotics Pack (Sample)",
+  "id": "justinsolstice/solstice-frontier-robotics-pack",
+  "subtitle": "Robot manipulation trajectories + MCTS reasoning + counterfactuals",
+  "description": "# Solstice Frontier Robotics Pack (Sample)\n\n**A synthetic robot-manipulation trajectory dataset with reasoning traces and counterfactual alternatives.** 1,000 episodes spanning pick-and-place, drawer manipulation, peg-in-hole insertion, and deformable manipulation across 3 robot embodiments.\n\nBuilt by [Solstice AI Studio](https://www.solsticestudio.ai/datasets) as a free sample of a larger commercial pack. 100% synthetic - no real robot logs, no proprietary teleoperation data.\n\n## What makes this different\n\nMost public robotics datasets give you trajectories. This pack gives you **trajectories + the reasoning that produced them** - every episode ships with an MCTS-derived reasoning trace, top-k counterfactual plans, and a reasoning-phenotype label. Useful if you are training a planner, evaluating a world model, or studying why agents pick one plan over another.\n\n## What is in the box\n\nEach episode is one JSONL record (Parquet mirror included) with nested sections:\n\n- **episode** - episode_id, task_family, task_name, difficulty, split (train/val/test), success\n- **robot** - platform, embodiment, control_mode, gripper, sensors, dof\n- **environment** - scene, target object, target zone, nested domain randomization, workspace metadata\n- **instruction** - structured language goal with `language` and `subgoals` fields\n- **trajectory** - ordered timestep sequence with joint positions/velocities, EE pose, gripper, force proxy, visibility, RGB/depth/segmentation frame paths, actions, rewards, and per-step skill labels\n- **counterfactuals** - top-3 MCTS plan alternatives (branch ID, plan signature, total reward, confidence, predicted success)\n- **agent_reasoning** - phenotype, genes, selected plan, best path, anomaly flags, gene signature\n- **metrics** - success, progress_final, pose_error_final_m, path_efficiency, grasp_stability_final, recovery_count, collision_free, failure_reason\n\nFormat: JSONL (one episode per line) + Parquet mirror. 1,000 episodes, ~20,000 timesteps total.\n\n## Robot platforms\n\n| Platform | Embodiment | DOF | Control | Sensors |\n|---|---|---|---|---|\n| franka_panda | Single arm, fixed base | 7 | End-effector delta pose | RGB + depth + joint state + EE pose + gripper |\n| ur5e_mobile | Mobile manipulator | 6 | Base + EE delta | RGB + depth + joint state + EE pose + base pose + LiDAR |\n| aloha_bimanual | Bimanual | 14 | Dual EE delta pose | RGB + wrist RGB + joint state + EE pose + tactile proxy |\n\n## Task families\n\n- **pick_place** - block-to-bin sorting on a tabletop\n- **drawer_manipulation** - open drawer, retrieve item, place in target zone\n- **insertion** - peg-in-hole with force-controlled alignment\n- **deformable_manipulation** - towel / cloth folding\n\n## Difficulty + success distribution\n\n| Difficulty | Sample mix | Starting pose error | Measured success rate |\n|---|---|---|---|\n| Easy | ~35% | 0.018 m | 55.9% |\n| Medium | ~45% | 0.032 m | 39.7% |\n| Hard | ~20% | 0.052 m | 22.3% |\n\nOverall 41.6% success rate with higher success on easier tiers and lower success on harder tiers. No 100%-success toy data; no 100%-failure degenerate data.\n\n## Reasoning phenotypes\n\nEvery episode is generated under one of four MCTS reasoning phenotypes - a reasoning style that biases plan selection:\n\n- **PRECISION_FIRST** - geometry + force control + vision. Prefers slower, more deliberate contact-rich trajectories.\n- **CONTACT_AWARE** - contact-rich manipulation bias for insertion and deformable interactions.\n- **RECOVERY_BIASED** - recovery + safety + sequencing. Reserves explicit retry / regrasp / relocalize branches.\n- **THROUGHPUT_GUARD** - latency + efficiency + planning. Trades cycle time against catastrophic-failure margin.\n\nThe phenotype label + gene signature let you stratify evaluation by reasoning style.\n\n## Use cases\n\n- Imitation learning and behavioral cloning\n- World-model training and offline evaluation\n- Language-conditioned manipulation policy training (VLA-style)\n- Planner / MCTS benchmark\n- Failure-mode analysis and recovery policy training\n- Embodiment transfer experiments\n- Multi-task foundation model pretraining\n\n## Quick start\n\n```python\nimport pandas as pd\n\ndf = pd.read_parquet(\"frontier_robotics_dataset.parquet\")\n\n# Success rate by difficulty\nprint(df.groupby(df[\"episode\"].map(lambda e: e[\"difficulty\"]))\n        .apply(lambda g: g[\"metrics\"].map(lambda m: m[\"success\"]).mean()))\n\n# Pull one episode's trajectory\nepisode = df.iloc[0]\nfor step in episode[\"trajectory\"]:\n    print(step[\"t\"], step[\"labels\"][\"skill\"], step[\"reward\"])\n```\n\n```python\n# JSONL streaming\nimport json\nwith open(\"frontier_robotics_dataset.jsonl\") as f:\n    for line in f:\n        record = json.loads(line)\n        instruction = record[\"instruction\"]\n        traj = record[\"trajectory\"]\n        success = record[\"metrics\"][\"success\"]\n```\n\n## Data quality checklist\n\n- Every episode has a populated trajectory, counterfactuals (top-3), agent_reasoning, and metrics block\n- metrics.success is consistent with terminal labels.object_state_change and termination_reason on the last trajectory step\n- Success rates stratify realistically by difficulty (no degenerate uniform outcomes)\n- Failure reasons distribute across timeout / misalignment / collision_guard\n- Frame paths are deterministic references (frames/{episode_id}/{t:04d}_rgb.png) - images not included\n\n## License\n\nReleased under **CC BY 4.0** - use freely for research, internal tooling, benchmarking, and commercial derivatives. Attribution appreciated.\n\nSynthetic data only - no real robot logs, no teleoperation recordings, no proprietary data.\n\n## Get the full pack\n\nThis is a **1,000-episode sample** across 4 task families and 3 robot platforms. The production pack scales to 10K-250K episode packs with custom task families (bimanual handover, tool use, articulated assembly, mobile-base navigation, long-horizon), custom robot embodiments, and paired frame data (RGB / depth / segmentation).\n\nProduction packs are used by AI labs training VLA / foundation-model manipulation policies, by world-model teams for offline evaluation, and by robotics startups for policy bring-up before real-robot data collection.\n\n**Self-serve (Stripe checkout):**\n- [**Sample Scale tier - $5,000**](https://buy.stripe.com/7sY5kD2j85QTfSb5lfeEo03) - ~25K records, one subject, 72-hour delivery.\n\n**Full pack + enterprise scope:**\n- [www.solsticestudio.ai/datasets](https://www.solsticestudio.ai/datasets) - per-SKU pricing across Starter / Professional / Enterprise tiers, plus commercial licensing, custom generation, and buyer-specific variants.\n\n**Procurement catalog:**\n- [SolsticeAI Data Storefront](https://solsticeai.mydatastorefront.com) - available via Datarade / Monda.\n\n## Citation\n\n```\n@dataset{solstice_frontier_robotics_2026,\n  title        = {Solstice Frontier Robotics Pack (Sample)},\n  author       = {Solstice AI Studio},\n  year         = {2026},\n  publisher    = {Kaggle},\n  url          = {https://www.kaggle.com/datasets/justinsolstice/solstice-frontier-robotics-pack}\n}\n```\n",
+  "licenses": [
+    {
+      "name": "CC BY 4.0"
+    }
+  ],
+  "keywords": [
+    "robotics",
+    "artificial intelligence",
+    "computer science"
+  ],
+  "collaborators": [],
+  "isPrivate": false,
+  "expectedUpdateFrequency": "never",
+  "userSpecifiedSources": "Generated synthetically by Solstice AI Studio (solsticestudio.ai) using a proprietary MCTS-based planner with multi-phenotype reasoning. No real robot logs, teleoperation recordings, or proprietary data were used. Released as a free sample of a larger commercial pack.",
+  "image": "cover.png",
+  "data": [
+    {
+      "description": "Primary dataset: 1,000 synthetic robot manipulation episodes. One JSON record per line. Each record contains episode metadata, robot spec, per-step trajectory, MCTS counterfactuals, reasoning traces, and metrics.",
+      "name": "frontier_robotics_dataset.jsonl",
+      "totalBytes": 31866320,
+      "columns": [
+        {
+          "name": "schema_version",
+          "description": "Schema version string for this dataset (e.g. 1.0.0-frontier-robotics)."
+        },
+        {
+          "name": "episode",
+          "description": "Episode-level identity and outcome: episode_id, trace_id, task_family (pick_place / drawer_manipulation / insertion / deformable_manipulation), task_name, difficulty (easy/medium/hard), split (train/validation/test), success, max_steps, seed, simulated, timestamp."
+        },
+        {
+          "name": "robot",
+          "description": "Robot specification: platform (franka_panda / ur5e_mobile / aloha_bimanual), embodiment, control_mode, gripper, sensors list, and dof (7 / 6 / 14)."
+        },
+        {
+          "name": "environment",
+          "description": "Per-episode scene configuration: scene, target_object, target_zone, nested domain_randomization controls, and workspace metadata."
+        },
+        {
+          "name": "instruction",
+          "description": "Structured language goal object with `language` and `subgoals`. Use as language input for VLA / language-conditioned policies."
+        },
+        {
+          "name": "trajectory",
+          "description": "Ordered list of 6-48 timesteps. Each step contains observation, action, reward, done, labels, termination_reason, target_object, target_zone."
+        },
+        {
+          "name": "counterfactuals",
+          "description": "Top-3 MCTS-explored plan alternatives ordered by total_reward descending. Each has branch_id, plan_signature, total_reward, confidence, and predicted_success."
+        },
+        {
+          "name": "agent_reasoning",
+          "description": "MCTS reasoning trace: reasoning_trace_id, phenotype, active genes, gene_signature, best_path, selected_plan, anomalous_reasoning, anomaly_explanation."
+        },
+        {
+          "name": "metrics",
+          "description": "Ground-truth episode evaluation: success, episode_length, progress_final, pose_error_final_m, path_efficiency, grasp_stability_final, recovery_count, collision_free, failure_reason."
+        },
+        {
+          "name": "delta_runtime",
+          "description": "Runtime-side diagnostics from the generation pipeline. Useful for reproducing the generation environment, not for policy training."
+        },
+        {
+          "name": "simulation",
+          "description": "Flight-recorder metadata: seed, generator version, and per-episode recording ID. Lets you trace any record back to the exact generator invocation."
+        }
+      ]
+    },
+    {
+      "description": "Parquet mirror of the JSONL for fast columnar loading with pandas, Polars, or Spark. Same schema as the JSONL - one row per episode with 11 nested struct columns.",
+      "name": "frontier_robotics_dataset.parquet",
+      "totalBytes": 3336501,
+      "columns": [
+        {
+          "name": "schema_version",
+          "description": "Schema version string for this dataset (e.g. 1.0.0-frontier-robotics)."
+        },
+        {
+          "name": "episode",
+          "description": "Episode-level identity and outcome: episode_id, trace_id, task_family (pick_place / drawer_manipulation / insertion / deformable_manipulation), task_name, difficulty (easy/medium/hard), split (train/validation/test), success, max_steps, seed, simulated, timestamp."
+        },
+        {
+          "name": "robot",
+          "description": "Robot specification: platform (franka_panda / ur5e_mobile / aloha_bimanual), embodiment, control_mode, gripper, sensors list, and dof (7 / 6 / 14)."
+        },
+        {
+          "name": "environment",
+          "description": "Per-episode scene configuration: scene, target_object, target_zone, nested domain_randomization controls, and workspace metadata."
+        },
+        {
+          "name": "instruction",
+          "description": "Structured language goal object with `language` and `subgoals`. Use as language input for VLA / language-conditioned policies."
+        },
+        {
+          "name": "trajectory",
+          "description": "Ordered list of 6-48 timesteps. Each step contains observation (joint_positions, joint_velocities, ee_pose, gripper_opening_m, force_proxy_n, visibility_score, rgb_path, depth_path, segmentation_path, target_object_pose), action (ee_delta, joint_delta, gripper_command, base_twist), reward, done, labels (skill, contact, collision, target_visible, object_state_change, failure_reason), termination_reason, target_object, target_zone."
+        },
+        {
+          "name": "counterfactuals",
+          "description": "Top-3 MCTS-explored plan alternatives ordered by total_reward descending. Each has branch_id, plan_signature, total_reward, confidence (0.2-0.95), and predicted_success."
+        },
+        {
+          "name": "agent_reasoning",
+          "description": "MCTS reasoning trace: reasoning_trace_id, phenotype, active genes, gene_signature, best_path, selected_plan, anomalous_reasoning, anomaly_explanation."
+        },
+        {
+          "name": "metrics",
+          "description": "Ground-truth episode evaluation: success, episode_length, progress_final (0-1), pose_error_final_m, path_efficiency (0.2-0.99), grasp_stability_final (0-1), recovery_count, collision_free, failure_reason (timeout / misalignment / collision_guard / null)."
+        },
+        {
+          "name": "delta_runtime",
+          "description": "Runtime-side diagnostics from the generation pipeline (KV-cache stats, state-store memory stats). Useful for reproducing the generation environment, not for policy training."
+        },
+        {
+          "name": "simulation",
+          "description": "Flight-recorder metadata for the generation event: seed, generator version, and per-episode recording ID. Lets you trace any record back to the exact generator invocation that produced it."
+        }
+      ]
+    },
+    {
+      "description": "Generation manifest: seed, generator version, record count, split sizes, per-platform and per-task counts.",
+      "name": "manifest.json",
+      "totalBytes": 1199,
+      "columns": [
+        {
+          "name": "pack_name",
+          "description": "Dataset pack identifier (e.g. solstice-frontier-robotics-pack)."
+        },
+        {
+          "name": "schema_version",
+          "description": "Version of the dataset schema used for generation."
+        },
+        {
+          "name": "seed",
+          "description": "Deterministic seed for this generation run."
+        },
+        {
+          "name": "row_count",
+          "description": "Total number of episodes generated."
+        },
+        {
+          "name": "output_dir",
+          "description": "Output directory where this pack was written."
+        },
+        {
+          "name": "parquet_written",
+          "description": "Whether the parquet mirror was successfully written."
+        },
+        {
+          "name": "parquet_error",
+          "description": "Error message if parquet mirror failed to write (null otherwise)."
+        },
+        {
+          "name": "flight_recorder_events",
+          "description": "Per-episode flight recorder event IDs linking records to generator invocations."
+        },
+        {
+          "name": "dna_stats",
+          "description": "Phenotype and gene distribution statistics across the pack."
+        },
+        {
+          "name": "coverage",
+          "description": "Task family, robot platform, difficulty, and split coverage breakdown."
+        }
+      ]
+    },
+    {
+      "description": "Audit report: success rate by difficulty / task / platform, failure reason distribution, invariant checks.",
+      "name": "audit_report.json",
+      "totalBytes": 877,
+      "columns": [
+        {
+          "name": "file_path",
+          "description": "Path of the JSONL file that was audited."
+        },
+        {
+          "name": "rows",
+          "description": "Total rows audited."
+        },
+        {
+          "name": "pass",
+          "description": "Boolean indicating whether the audit passed all invariants."
+        },
+        {
+          "name": "valid_json",
+          "description": "Count of rows with valid JSON."
+        },
+        {
+          "name": "invalid_json",
+          "description": "Count of rows that failed JSON parsing."
+        },
+        {
+          "name": "invalid_schema_version",
+          "description": "Count of rows with unexpected schema_version."
+        },
+        {
+          "name": "missing_required_keys",
+          "description": "Count of rows missing top-level required keys."
+        },
+        {
+          "name": "duplicate_episode_ids",
+          "description": "Count of duplicate episode_id values."
+        },
+        {
+          "name": "unsorted_counterfactuals",
+          "description": "Count of rows where counterfactuals are not sorted by total_reward descending."
+        },
+        {
+          "name": "trajectory_failures",
+          "description": "Count of trajectory-level invariant failures (e.g. terminal label mismatches)."
+        },
+        {
+          "name": "empty_trajectory",
+          "description": "Count of rows with an empty trajectory list."
+        },
+        {
+          "name": "splits",
+          "description": "Per-split row counts (train/validation/test)."
+        },
+        {
+          "name": "task_families",
+          "description": "Per-task-family row counts."
+        },
+        {
+          "name": "robot_platforms",
+          "description": "Per-robot-platform row counts."
+        },
+        {
+          "name": "difficulty_distribution",
+          "description": "Per-difficulty row counts."
+        },
+        {
+          "name": "outcomes",
+          "description": "Distribution of success and failure_reason outcomes across the pack."
+        }
+      ]
+    }
+  ]
+}

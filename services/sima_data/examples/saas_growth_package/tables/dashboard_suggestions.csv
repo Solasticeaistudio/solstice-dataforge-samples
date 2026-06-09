@@ -1,0 +1,9 @@
+dashboard_name,chart_name,chart_type,primary_table,x_axis,y_axis,filter_suggestion
+SaaS Growth Overview,Revenue Over Time,Line,growth_metrics,date,revenue,company_name
+SaaS Growth Overview,MRR and Active Customers,Dual Axis Line,growth_metrics,date,"mrr, active_customers",company_name
+Acquisition Efficiency,CAC vs LTV,Scatter,growth_metrics,cac,ltv,company_name
+Acquisition Efficiency,Channel Revenue Contribution,Stacked Bar,channel_performance,date,revenue_generated,"channel, company_name"
+Customer Health,New vs Churned Customers,Clustered Column,growth_metrics,date,"new_customers, churned_customers",company_name
+Customer Health,Churn Rate Over Time,Line,growth_metrics,date,churn_rate,company_name
+Segment Economics,Segment LTV/CAC,Grouped Bar,customer_segments,segment,"avg_ltv, avg_cac",company_name
+Segment Economics,Segment Revenue Mix,Stacked Bar,customer_segments,company_name,avg_revenue,segment

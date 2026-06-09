@@ -1,0 +1,21 @@
+{
+  "package_id": "solstice-saas-growth-pack",
+  "title": "Solstice SaaS Growth Pack",
+  "generator_id": "solstice-saas-growth",
+  "generator_version": "1.0.0",
+  "synthetic": true,
+  "tables": [
+    "tables/companies.csv",
+    "tables/growth_metrics.csv",
+    "tables/channel_performance.csv",
+    "tables/customer_segments.csv",
+    "tables/metric_definitions.csv",
+    "tables/dashboard_suggestions.csv"
+  ],
+  "config": {
+    "companies": 3,
+    "start_date": "2024-01-01",
+    "end_date": "2024-01-14",
+    "seed": 7
+  }
+}

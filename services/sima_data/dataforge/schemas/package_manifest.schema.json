@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://solstice.studio/schemas/dataforge/package_manifest.schema.json",
+  "title": "Solstice DataForge Package Manifest",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "package_id",
+    "title",
+    "generator_id",
+    "generator_version",
+    "synthetic",
+    "config"
+  ],
+  "properties": {
+    "package_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generator_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "synthetic": {
+      "const": true
+    },
+    "config": {
+      "type": "object"
+    },
+    "tables": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "traces": {
+      "type": "object"
+    },
+    "events": {
+      "type": "object"
+    },
+    "episodes": {
+      "type": "object"
+    },
+    "quality_artifacts": {
+      "type": "object"
+    },
+    "generation_summary": {
+      "type": "object"
+    }
+  },
+  "x-required-package-docs": [
+    "README.md",
+    "synthetic_data_statement.md",
+    "data_dictionary.csv",
+    "validation_report.md",
+    "license.md"
+  ]
+}

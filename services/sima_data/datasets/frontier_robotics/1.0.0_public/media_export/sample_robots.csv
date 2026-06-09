@@ -1,0 +1,4 @@
+control_mode,dof,embodiment,gripper,platform,sensors
+base_and_ee_delta,6,mobile_manipulator,parallel_jaw,ur5e_mobile,['rgb' 'depth' 'joint_state' 'ee_pose' 'base_pose' 'lidar']
+dual_ee_delta_pose,14,bimanual,parallel_jaw,aloha_bimanual,['rgb' 'wrist_rgb' 'joint_state' 'ee_pose' 'tactile_proxy']
+ee_delta_pose,7,single_arm_fixed_base,parallel_jaw,franka_panda,['rgb' 'depth' 'joint_state' 'ee_pose' 'gripper_state']

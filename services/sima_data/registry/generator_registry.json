@@ -1,0 +1,731 @@
+{
+  "schema_version": "0.1.0",
+  "name": "Solstice DataForge Generator Registry",
+  "description": "Curated inventory of SIMA data generators that can be standardized behind DataForge, SDK, and API surfaces.",
+  "default_package_layout": [
+    "manifest.json",
+    "README.md",
+    "synthetic_data_statement.md",
+    "data_dictionary.csv",
+    "validation_report.md",
+    "license.md",
+    "tables/",
+    "exports/",
+    "notebooks/",
+    "sdk/",
+    "sales/"
+  ],
+  "generators": [
+    {
+      "generator_id": "nemesis-cyber-v4",
+      "name": "Nemesis Cyber Adversarial Traces",
+      "family": "cybersecurity",
+      "buyer_product": "Nemesis Cyber Environment",
+      "maturity": "production_candidate",
+      "domains": ["cybersecurity", "soc", "agent_eval", "secure_operations"],
+      "description": "Generates vulnerability, exploit, detection, patch, and response traces for SOC workflows and security-agent evaluation.",
+      "source": {
+        "path": "engines/dataset_engines/generate_nemesis_v4.py",
+        "entrypoint": "python engines/dataset_engines/generate_nemesis_v4.py",
+        "cli_args": ["--count", "--output-dir", "--no-parquet", "--no-jsonl"],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["jsonl", "parquet"],
+      "active_dataset_paths": ["datasets/nemesis_v4/4.0.0", "datasets/nemesis_cyber_security/2.5M"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl", "parquet"],
+        "include_reasoning": true
+      },
+      "sample_prompts": [
+        "Generate a SOC dataset with phishing, IAM abuse, false positives, analyst escalation, and patch outcomes.",
+        "Create cyber traces for evaluating an agent that must detect exploit type and recommend the next response action.",
+        "Build a security environment with successful attacks, blocked attacks, patch cycles, and noisy telemetry."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": true,
+        "needs_wrapper": false
+      },
+      "wrapper": "services.sima_data.dataforge.generators.SolsticeNemesisCyberGenerator",
+      "notes": ["Standardized DataForge wrapper for cyber traces and agent-eval packaging."]
+    },
+    {
+      "generator_id": "aestrea-arc-t",
+      "name": "Aestrea ARC-T DeFi Decision Telemetry",
+      "family": "finance_defi",
+      "buyer_product": "Aestrea DeFi Environment",
+      "maturity": "production_candidate",
+      "domains": ["defi", "finance", "risk", "execution", "agent_eval"],
+      "description": "Generates chain-aware DeFi risk-to-execution telemetry with market regimes, strategies, outcomes, and PnL labels.",
+      "source": {
+        "path": "engines/dataset_engines/generate_aestrea_arc_t.py",
+        "entrypoint": "python engines/dataset_engines/generate_aestrea_arc_t.py",
+        "cli_args": ["--count", "--output"],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl", "parquet"],
+      "active_dataset_paths": ["datasets/aestrea_arc_t/3.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 100000,
+        "output_formats": ["jsonl", "parquet"],
+        "include_reasoning": true
+      },
+      "sample_prompts": [
+        "Generate DeFi execution traces across Ethereum, Arbitrum, Optimism, and Solana under stressed liquidity.",
+        "Create a trading-agent eval set with oracle staleness, whale dumps, TVL collapse, and governance attack scenarios.",
+        "Build a synthetic DeFi risk environment with strategy choices, execution quality, and PnL outcomes."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": true,
+        "needs_wrapper": false
+      },
+      "wrapper": "services.sima_data.dataforge.generators.SolsticeAestreaArcTGenerator",
+      "notes": ["Standardized DataForge wrapper preserves nested JSONL and adds flattened Parquet partitioned by chain."]
+    },
+    {
+      "generator_id": "solstice-saas-growth",
+      "legacy_ids": ["easyanalytica-growth"],
+      "name": "Solstice SaaS Growth Pack",
+      "family": "saas_growth",
+      "buyer_product": "SaaS Growth Environment",
+      "maturity": "public_sample",
+      "domains": ["saas", "revops", "growth", "analytics", "bi"],
+      "description": "Generates dashboard-ready synthetic SaaS growth data across companies, customer segments, channels, metrics, and dashboard suggestions.",
+      "source": {
+        "path": "engines/dataset_engines/generate_easyanalytica_growth_dataset.py",
+        "entrypoint": "python engines/dataset_engines/generate_easyanalytica_growth_dataset.py",
+        "cli_args": ["--output-dir"],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["csv"],
+      "active_dataset_paths": ["datasets/saas_growth/1.0.0_public"],
+      "legacy_dataset_paths": ["datasets/easyanalytica_growth/1.0.0", "samples/easyanalytica_growth/1.0.0"],
+      "capabilities": {
+        "multi_table": true,
+        "reasoning_traces": false,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "companies": 12,
+        "start_date": "2024-01-01",
+        "end_date": "2024-12-31",
+        "seed": 42,
+        "output_formats": ["csv"],
+        "include_dashboard_suggestions": true
+      },
+      "sample_prompts": [
+        "Create a SaaS growth dataset for MRR, churn, CAC, LTV, channels, accounts, and customer segments.",
+        "Build a RevOps demo environment for a dashboard that explains retention and channel performance.",
+        "Generate startup growth analytics data with noisy marketing channels and customer-segment differences."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": true,
+        "needs_wrapper": false
+      },
+      "wrapper": "services.sima_data.dataforge.generators.SolsticeSaaSGrowthGenerator",
+      "notes": ["First standardized DataForge wrapper. Legacy EasyAnalytica naming is retained only as an alias and source-script detail."]
+    },
+    {
+      "generator_id": "frontier-robotics",
+      "name": "Frontier Robotics Task Execution",
+      "family": "robotics_physical_systems",
+      "buyer_product": "Frontier Robotics Environment",
+      "maturity": "public_sample",
+      "domains": ["robotics", "embodied_ai", "task_execution", "agent_eval"],
+      "description": "Generates robot task episodes, failures, counterfactuals, reasoning traces, and execution outcomes.",
+      "source": {
+        "path": "engines/dataset_engines/generate_frontier_robotics_dataset.py",
+        "entrypoint": "python engines/dataset_engines/generate_frontier_robotics_dataset.py",
+        "cli_args": ["--count", "--output-dir", "--no-parquet"],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["jsonl", "parquet"],
+      "active_dataset_paths": ["datasets/frontier_robotics/1.0.0_public"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 1000,
+        "output_formats": ["jsonl", "parquet"],
+        "include_reasoning": true
+      },
+      "sample_prompts": [
+        "Generate robotics task episodes with navigation failures, recovery plans, and counterfactual traces.",
+        "Create an embodied-agent eval set for task success, failure states, and corrective actions.",
+        "Build a warehouse robot environment with manipulation, mobility, sensing, and safety edge cases."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": true,
+        "needs_wrapper": false
+      },
+      "wrapper": "services.sima_data.dataforge.generators.SolsticeFrontierRoboticsGenerator",
+      "notes": ["Standardized DataForge wrapper preserves robotics JSONL/parquet artifacts and adds package-level docs and validation."]
+    },
+    {
+      "generator_id": "frontier-multiverse",
+      "name": "Frontier Multiverse Infrastructure Resilience",
+      "family": "industrial_infrastructure",
+      "buyer_product": "Frontier Multiverse Environment",
+      "maturity": "candidate",
+      "domains": ["infrastructure", "data_center", "resilience", "agent_eval"],
+      "description": "Generates infrastructure and data-center decision traces with branch outcomes and resilience scenarios.",
+      "source": {
+        "path": "engines/dataset_engines/generate_frontier_multiverse_dataset.py",
+        "entrypoint": "python engines/dataset_engines/generate_frontier_multiverse_dataset.py",
+        "cli_args": ["--count", "--output-dir", "--no-parquet"],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["jsonl", "parquet"],
+      "active_dataset_paths": ["datasets/frontier_multiverse/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 1500,
+        "output_formats": ["jsonl", "parquet"],
+        "include_reasoning": true
+      },
+      "sample_prompts": [
+        "Generate data-center resilience scenarios with outages, capacity pressure, and recovery decisions.",
+        "Create infrastructure agent traces that compare fast containment against deep diagnosis.",
+        "Build a synthetic operating environment for AI infrastructure incident response."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": true,
+        "needs_wrapper": false
+      },
+      "wrapper": "services.sima_data.dataforge.generators.SolsticeFrontierMultiverseGenerator",
+      "notes": ["Standardized DataForge wrapper preserves infrastructure event JSONL/parquet artifacts and adds package-level docs and validation."]
+    },
+    {
+      "generator_id": "automotive-seed",
+      "name": "Hyperion Drive Automotive Seed",
+      "family": "robotics_physical_systems",
+      "buyer_product": "Automotive Telemetry Environment",
+      "maturity": "candidate",
+      "domains": ["automotive", "adas", "telemetry", "physical_ai"],
+      "description": "Generates automotive decision and telemetry records for ADAS, fleet, and edge-case analysis.",
+      "source": {
+        "path": "engines/dataset_engines/generate_automotive_seed.py",
+        "entrypoint": "python engines/dataset_engines/generate_automotive_seed.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": ["datasets/automotive_seed/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate ADAS telemetry with near-miss events, driver interventions, and environmental conditions.",
+        "Create automotive edge-case records for fleet analytics and physical-AI demos.",
+        "Build a vehicle operations dataset with synthetic sensor and decision traces."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": true,
+        "needs_wrapper": false
+      },
+      "wrapper": "services.sima_data.dataforge.generators.SolsticeAutomotiveSeedGenerator",
+      "notes": ["Standardized DataForge wrapper adds configurable count/seed package generation for automotive JSONL telemetry."]
+    },
+    {
+      "generator_id": "biotech-seed",
+      "name": "Yinsen Bio-Pulse Biotech Seed",
+      "family": "health_life_sciences",
+      "buyer_product": "Bio-Pulse Life Sciences Environment",
+      "maturity": "candidate",
+      "domains": ["biotech", "life_sciences", "research", "healthcare"],
+      "description": "Generates biotech reasoning traces and research-oriented synthetic records.",
+      "source": {
+        "path": "engines/dataset_engines/generate_biotech_seed.py",
+        "entrypoint": "python engines/dataset_engines/generate_biotech_seed.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": ["datasets/biotech_seed/1.0.0", "samples/biotech_seed/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": false,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate biotech research traces for biomarker discovery and experiment triage.",
+        "Create a life-sciences synthetic dataset for research workflow demos.",
+        "Build a biotech agent evaluation sample with hypothesis, evidence, and next-step recommendations."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Needs CLI normalization and package docs."]
+    },
+    {
+      "generator_id": "pharma-seed",
+      "name": "Aether Pharma Seed",
+      "family": "health_life_sciences",
+      "buyer_product": "Pharma and PBM Analytics Environment",
+      "maturity": "candidate",
+      "domains": ["pharma", "pbm", "healthcare", "pricing"],
+      "description": "Generates pharma and PBM pricing, access, and operational telemetry.",
+      "source": {
+        "path": "engines/dataset_engines/generate_pharma_seed.py",
+        "entrypoint": "python engines/dataset_engines/generate_pharma_seed.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": ["datasets/pharma_seed/1.0.0", "samples/pharma_seed/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate PBM and drug-pricing telemetry for formulary, rebate, and access analysis.",
+        "Create pharma synthetic data for pricing pressure, payer behavior, and utilization scenarios.",
+        "Build a healthcare analytics demo dataset around medication access and commercial outcomes."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Needs CLI normalization and explicit responsible-use docs."]
+    },
+    {
+      "generator_id": "coding-agent-2-5m",
+      "name": "SIMA Coding Agent",
+      "family": "coding_agents",
+      "buyer_product": "Coding Agent Eval Environment",
+      "maturity": "candidate",
+      "domains": ["coding_agents", "secure_code", "agent_eval", "software_engineering"],
+      "description": "Generates coding-agent traces and reasoning data for agent training and evaluation.",
+      "source": {
+        "path": "engines/dataset_engines/generate_coding_agent_2_5M.py",
+        "entrypoint": "python engines/dataset_engines/generate_coding_agent_2_5M.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["parquet", "jsonl"],
+      "active_dataset_paths": ["datasets/sima_coding_agent/2.5M", "samples/sima_coding_agent/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 2500000,
+        "output_formats": ["parquet"]
+      },
+      "sample_prompts": [
+        "Generate coding-agent eval tasks with bug reports, patches, tests, and review outcomes.",
+        "Create secure-coding traces with vulnerabilities, fixes, and policy violations.",
+        "Build a software-engineering agent dataset for task planning, implementation, and regression checks."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Large-output generator should be wrapped after the small sample path is standardized."]
+    },
+    {
+      "generator_id": "all-subjects-v4",
+      "name": "All Subjects Reasoning Dataset",
+      "family": "coding_agents",
+      "buyer_product": "General Reasoning Eval Pack",
+      "maturity": "prototype",
+      "domains": ["reasoning", "coding_agents", "education", "agent_eval"],
+      "description": "Generates all-subject reasoning examples for broad agent evaluation.",
+      "source": {
+        "path": "engines/dataset_engines/generate_all_subjects_v4.py",
+        "entrypoint": "python engines/dataset_engines/generate_all_subjects_v4.py",
+        "cli_args": ["--count", "--output-dir", "--no-parquet", "--no-jsonl"],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["jsonl", "parquet"],
+      "active_dataset_paths": [],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": false,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl", "parquet"]
+      },
+      "sample_prompts": [
+        "Generate a mixed-subject reasoning eval for coding, math, science, and operations tasks.",
+        "Create broad reasoning tasks with expected answers and difficulty labels.",
+        "Build a general agent-eval dataset for comparing reasoning styles."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Not a flagship product until target buyer is sharper."]
+    },
+    {
+      "generator_id": "forge-industrial",
+      "name": "Forge Industrial Intelligence",
+      "family": "industrial_infrastructure",
+      "buyer_product": "Forge Industrial Environment",
+      "maturity": "candidate",
+      "domains": ["industrial", "logistics", "infrastructure", "real_estate"],
+      "description": "Generates dense industrial, logistics, and infrastructure decision records.",
+      "source": {
+        "path": "engines/dataset_engines/generate_forge_true_final.py",
+        "entrypoint": "python engines/dataset_engines/generate_forge_true_final.py",
+        "cli_args": ["--count", "--output"],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": ["samples/srs_distribution_operations/5.2.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate logistics and industrial real-estate scenarios for warehouse site selection and risk scoring.",
+        "Create industrial operations data with constraints, tradeoffs, and investment decisions.",
+        "Build an infrastructure decision dataset for agent evaluation and analytics demos."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": []
+    },
+    {
+      "generator_id": "finance-seed-v3",
+      "name": "Dark Pool Finance Seed",
+      "family": "finance_defi",
+      "buyer_product": "Financial Anomaly Environment",
+      "maturity": "candidate",
+      "domains": ["finance", "market_microstructure", "anomaly_detection", "risk"],
+      "description": "Generates financial intelligence and anomaly-style records for market and risk demos.",
+      "source": {
+        "path": "engines/dataset_engines/generate_finance_seed_v3.py",
+        "entrypoint": "python engines/dataset_engines/generate_finance_seed_v3.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": [],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate financial anomaly records for dark-pool surveillance and risk analytics.",
+        "Create market microstructure traces with suspicious activity and investigation labels.",
+        "Build a finance demo dataset for fraud, anomaly, and compliance workflows."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Needs active dataset path and CLI normalization."]
+    },
+    {
+      "generator_id": "ms-proximal-weakness",
+      "name": "MS Proximal Weakness Concept Sample",
+      "family": "health_life_sciences",
+      "buyer_product": "Clinical Concept Sample",
+      "maturity": "public_sample",
+      "domains": ["healthcare", "clinical", "neurology", "concept_sample"],
+      "description": "Generates a focused clinical concept sample around proximal weakness patterns.",
+      "source": {
+        "path": "engines/dataset_engines/generate_ms_proximal_weakness_sample.py",
+        "entrypoint": "python engines/dataset_engines/generate_ms_proximal_weakness_sample.py",
+        "cli_args": ["--count", "--output"],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": ["samples/ms_proximal_weakness/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "count": 250,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate a small clinical concept sample for proximal weakness differential reasoning.",
+        "Create synthetic neurology records with symptoms, exam findings, and likely next steps.",
+        "Build a compact healthcare sample for demonstrating clinical data generation."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": true,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Keep as sample/proof, not core commercial wedge."]
+    },
+    {
+      "generator_id": "secure-coding-sample",
+      "name": "Secure Coding Sample",
+      "family": "coding_agents",
+      "buyer_product": "Secure Coding Agent Eval Sample",
+      "maturity": "prototype",
+      "domains": ["secure_code", "coding_agents", "security", "agent_eval"],
+      "description": "Generates secure-coding examples and vulnerability/fix records.",
+      "source": {
+        "path": "engines/dataset_engines/generate_secure_coding_sample.py",
+        "entrypoint": "python engines/dataset_engines/generate_secure_coding_sample.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": [],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 1000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate secure-coding tasks with vulnerable snippets, fixes, and review labels.",
+        "Create code-security eval items for agent patch quality and policy compliance.",
+        "Build a small secure-coding dataset for demoing vulnerability remediation agents."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Potentially merge with coding-agent family after wrapper design."]
+    },
+    {
+      "generator_id": "atlas-apex",
+      "name": "Atlas Apex Cross-Domain Frontier",
+      "family": "cross_domain_frontier",
+      "buyer_product": "Atlas Apex Experimental Environment",
+      "maturity": "prototype",
+      "domains": ["cross_domain", "frontier", "agent_eval", "decision_intelligence"],
+      "description": "Generates experimental cross-domain decision examples and frontier reasoning traces.",
+      "source": {
+        "path": "engines/dataset_engines/generate_atlas_seed.py",
+        "entrypoint": "python engines/dataset_engines/generate_atlas_seed.py",
+        "cli_args": [],
+        "output_mode": "file"
+      },
+      "supported_outputs": ["jsonl"],
+      "active_dataset_paths": [],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": true,
+        "scenario_mix": true,
+        "labels": true,
+        "edge_cases": true,
+        "agent_eval_ready": true
+      },
+      "default_config": {
+        "count": 10000,
+        "output_formats": ["jsonl"]
+      },
+      "sample_prompts": [
+        "Generate cross-domain decision traces that combine operational, financial, and technical constraints.",
+        "Create frontier reasoning examples for comparing agent strategies under ambiguity.",
+        "Build an experimental agent-eval environment with high-variance decision tasks."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Keep experimental until positioning is clearer."]
+    },
+    {
+      "generator_id": "neuro-dataset",
+      "name": "Neuro Toushi Dataset",
+      "family": "health_life_sciences",
+      "buyer_product": "Neuro Signal Environment",
+      "maturity": "candidate",
+      "domains": ["neuro", "signals", "healthcare", "time_series"],
+      "description": "Generates or packages neuro signal windows and metadata for signal-analysis workflows.",
+      "source": {
+        "path": "engines/standalone/generate_neuro_dataset.py",
+        "entrypoint": "python engines/standalone/generate_neuro_dataset.py",
+        "cli_args": [],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["npy", "jsonl"],
+      "active_dataset_paths": ["datasets/neuro/1.0.0"],
+      "capabilities": {
+        "multi_table": false,
+        "reasoning_traces": false,
+        "scenario_mix": false,
+        "labels": true,
+        "edge_cases": false,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "output_formats": ["npy", "jsonl"]
+      },
+      "sample_prompts": [
+        "Generate neuro signal windows with metadata and train/validation/test splits.",
+        "Create a synthetic neuro time-series package for model development demos.",
+        "Build a signal-analysis dataset with labeled windows and quality metadata."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Different asset type than most generators; needs custom package rules."]
+    },
+    {
+      "generator_id": "enterprise-media-export",
+      "name": "Enterprise Media Export",
+      "family": "enterprise_operations",
+      "buyer_product": "Enterprise Media Sample",
+      "maturity": "prototype",
+      "domains": ["enterprise", "media", "rag", "agent_eval"],
+      "description": "Generates enterprise media exports for demos and heterogeneous retrieval workflows.",
+      "source": {
+        "path": "engines/standalone/generate_enterprise_media.py",
+        "entrypoint": "python engines/standalone/generate_enterprise_media.py",
+        "cli_args": [],
+        "output_mode": "directory"
+      },
+      "supported_outputs": ["json", "md"],
+      "active_dataset_paths": ["samples/enterprise_media_export/unversioned"],
+      "capabilities": {
+        "multi_table": true,
+        "reasoning_traces": false,
+        "scenario_mix": true,
+        "labels": false,
+        "edge_cases": true,
+        "agent_eval_ready": false
+      },
+      "default_config": {
+        "output_formats": ["json", "md"]
+      },
+      "sample_prompts": [
+        "Generate enterprise documents and media artifacts for a RAG demo.",
+        "Create a heterogeneous enterprise media package with docs, summaries, and metadata.",
+        "Build a sample enterprise knowledge environment for retrieval testing."
+      ],
+      "standardization_status": {
+        "registry_complete": true,
+        "standard_cli": false,
+        "standard_package": false,
+        "needs_wrapper": true
+      },
+      "notes": ["Could become part of Enterprise Ops environment packaging."]
+    }
+  ]
+}

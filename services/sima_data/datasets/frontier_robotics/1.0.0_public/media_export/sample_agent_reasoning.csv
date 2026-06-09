@@ -1,0 +1,129 @@
+anomalous_reasoning,anomaly_explanation,best_path,gene_signature,genes,phenotype,reasoning_trace_id,selected_plan
+False,Insufficient data for anomaly detection,['frontier_robotics.robot_step_d57788'],4dc7b454,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",PRECISION_FIRST,trace_9d4c4dc7b454,['robot_step']
+False,Insufficient data for anomaly detection,"['frontier_robotics.robot_step_b52167'
+ 'frontier_robotics.robot_step_06ea5a']",34704517,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_006d34704517,['robot_step' 'robot_step']
+False,Insufficient data for anomaly detection,['frontier_robotics.robot_step_d57788'],87a36b53,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",THROUGHPUT_GUARD,trace_21a187a36b53,['robot_step']
+False,Insufficient data for anomaly detection,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",54e4a654,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_d8cb54e4a654,['robot_step' 'robot_step']
+False,Insufficient data for anomaly detection,"['frontier_robotics.robot_step_b52167'
+ 'frontier_robotics.robot_step_06ea5a']",184bce59,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_f243184bce59,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_ac20cb'],ff5657ce,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",PRECISION_FIRST,trace_1323ff5657ce,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_5627c3']",caa0cad8,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_a0f6caa0cad8,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_ac20cb'],1ed9095e,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",CONTACT_AWARE,trace_78611ed9095e,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_5627c3'
+ 'frontier_robotics.robot_step_ac20cb']",a49313e4,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",PRECISION_FIRST,trace_8c28a49313e4,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],7e56af3f,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",PRECISION_FIRST,trace_d0a37e56af3f,['robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],4c4b860c,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",PRECISION_FIRST,trace_d50a4c4b860c,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",a9000f2b,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_6647a9000f2b,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",3975f526,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_b5e63975f526,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",1ccf95cc,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_9ba41ccf95cc,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_ac20cb'],902a638e,"['decomposition' 'memory_augmented' 'multi_neuron' 'quick_halt'
+ 'uncertainty_aware']",RECOVERY_BIASED,trace_8811902a638e,['robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],ad180555,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_1214ad180555,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",4db5e0c7,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",PRECISION_FIRST,trace_1d5c4db5e0c7,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],e2c7e29d,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_9c3fe2c7e29d,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",ef31b37f,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",PRECISION_FIRST,trace_3d94ef31b37f,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",485c9120,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_4498485c9120,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],1861fd22,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",THROUGHPUT_GUARD,trace_86731861fd22,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",86f14dfa,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_cc0d86f14dfa,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",dfbfef38,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_760fdfbfef38,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",b2fce0de,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_a0d2b2fce0de,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_b52167'
+ 'frontier_robotics.robot_step_06ea5a']",77fa6cc8,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_484977fa6cc8,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",2397de7b,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_bd0d2397de7b,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_1d17b0'
+ 'frontier_robotics.robot_step_ac20cb']",66c9d7d8,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_d96c66c9d7d8,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_5627c3'
+ 'frontier_robotics.robot_step_ac20cb']",3d1c19b1,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_a84f3d1c19b1,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",398303c0,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_81ec398303c0,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",cf4bcfc8,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_eda9cf4bcfc8,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_1d17b0'
+ 'frontier_robotics.robot_step_ac20cb']",6271e55d,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_28f06271e55d,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",88a28889,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_36a588a28889,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],c887e588,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",THROUGHPUT_GUARD,trace_9d87c887e588,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d88710'
+ 'frontier_robotics.robot_step_fafc51'
+ 'frontier_robotics.robot_step_d57788']",8e022151,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",PRECISION_FIRST,trace_95968e022151,['robot_step' 'robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",b3219e59,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",PRECISION_FIRST,trace_4a88b3219e59,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",fe1385f6,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_98b3fe1385f6,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_b7b4c9'
+ 'frontier_robotics.robot_step_ac20cb']",8dd53ae0,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_0fca8dd53ae0,['robot_step' 'robot_step']
+False,Reasoning appears normal,['frontier_robotics.robot_step_d57788'],3e1c3a8f,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'quick_halt' 'uncertainty_aware']",THROUGHPUT_GUARD,trace_47903e1c3a8f,['robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",f42848ae,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_9e42f42848ae,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",814faf96,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_5d7f814faf96,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_b52167'
+ 'frontier_robotics.robot_step_06ea5a']",25c0b2fe,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_0aeb25c0b2fe,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",d84e7587,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_8bfad84e7587,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",ae23d30c,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_d3fdae23d30c,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_b52167'
+ 'frontier_robotics.robot_step_06ea5a']",a1cc518f,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_55dba1cc518f,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",bf14e83b,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_4caebf14e83b,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",57c645c4,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_783357c645c4,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_b52167'
+ 'frontier_robotics.robot_step_06ea5a']",66d4c522,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_5eec66d4c522,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d88710'
+ 'frontier_robotics.robot_step_fafc51'
+ 'frontier_robotics.robot_step_d57788']",a19891be,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",CONTACT_AWARE,trace_91c7a19891be,['robot_step' 'robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_ac20cb'
+ 'frontier_robotics.robot_step_ac20cb']",19989aad,['decomposition' 'memory_augmented' 'multi_neuron' 'uncertainty_aware'],RECOVERY_BIASED,trace_595919989aad,['robot_step' 'robot_step']
+False,Reasoning appears normal,"['frontier_robotics.robot_step_d9106c'
+ 'frontier_robotics.robot_step_7a50fe']",dc6419d9,"['cross_reference' 'decomposition' 'memory_augmented' 'multi_neuron'
+ 'uncertainty_aware']",THROUGHPUT_GUARD,trace_7779dc6419d9,['robot_step' 'robot_step']

@@ -1,0 +1,349 @@
+# Dataset Card: EasyAnalytica Startup Growth Dataset v1.0 (Dashboard-Ready SaaS Metrics)
+
+## Overview
+
+The **EasyAnalytica Startup Growth Dataset v1.0** is a synthetic, relational CSV dataset pack designed to simulate SaaS business performance in a way that is immediately usable in analytics dashboards.
+
+The dataset captures:
+
+* recurring revenue growth
+* customer acquisition and churn
+* channel-level marketing performance
+* segment-level unit economics
+* pre-calculated SaaS metrics such as CAC, LTV, MRR, and churn rate
+
+The primary design goal is simple:
+
+**plug the dataset into EasyAnalytica and instantly get a credible SaaS analytics dashboard without cleanup work.**
+
+Unlike raw export-style datasets, this pack is intentionally structured for:
+
+* clean joins
+* stable IDs
+* chart-friendly time series
+* pre-modeled business narratives
+
+---
+
+## Key Characteristics
+
+* **Schema Version:** 1.0.0-easyanalytica-growth
+* **Data Type:** Fully synthetic
+* **Format:** Relational CSV pack
+* **Scale:** Small demo to multi-company dashboard pack
+* **Domain:** SaaS growth analytics / startup performance
+
+---
+
+## Data Structure
+
+The pack includes six coordinated files:
+
+### 1. Companies Table
+
+* **companies.csv**
+
+Includes:
+
+* company ID
+* company name
+* industry
+* growth style
+* founded date
+* average revenue per customer
+* gross margin
+* initial active customers
+
+This acts as the master dimension table.
+
+---
+
+### 2. Growth Metrics Table
+
+* **growth_metrics.csv**
+
+Grain:
+
+* one row per `date x company`
+
+Includes:
+
+* revenue
+* MRR
+* new customers
+* churned customers
+* active customers
+* CAC
+* LTV
+* marketing spend
+* churn rate
+
+This is the primary dashboard fact table.
+
+---
+
+### 3. Channel Performance Table
+
+* **channel_performance.csv**
+
+Grain:
+
+* one row per `date x company x channel`
+
+Includes:
+
+* impressions
+* clicks
+* conversions
+* cost
+* revenue generated
+* conversion rate
+* click-through rate
+
+This powers acquisition and attribution dashboards.
+
+---
+
+### 4. Customer Segments Table
+
+* **customer_segments.csv**
+
+Grain:
+
+* one row per `company x segment`
+
+Includes:
+
+* segment name
+* average LTV
+* average CAC
+* churn rate
+* average revenue
+
+This supports unit economics and segment comparison analysis.
+
+---
+
+### 5. Metric Definitions Table
+
+* **metric_definitions.csv**
+
+Includes:
+
+* metric name
+* definition
+* formula
+* source table
+* valid grain
+
+This makes the dataset interpretable without external documentation.
+
+---
+
+### 6. Dashboard Suggestions Table
+
+* **dashboard_suggestions.csv**
+
+Includes:
+
+* dashboard name
+* chart name
+* chart type
+* source table
+* suggested axes
+* filter suggestions
+
+This helps convert the dataset into a demo or onboarding experience.
+
+---
+
+## What Makes This Dataset Different
+
+This dataset is not just “synthetic business data.”
+
+It is designed as a **dashboard-ready product asset**.
+
+### Pre-calculated SaaS Metrics
+
+The dataset already includes:
+
+* MRR
+* CAC
+* LTV
+* churn rate
+* conversion rate
+* click-through rate
+
+This removes formula friction for users.
+
+---
+
+### Clean Relational Structure
+
+The pack is intentionally designed with:
+
+* stable company IDs
+* consistent joins
+* no ambiguous table grain
+* no null-heavy cleanup burden
+
+---
+
+### Time-Series Ready
+
+The dataset is optimized for:
+
+* revenue-over-time charts
+* customer growth charts
+* CAC/LTV trend analysis
+* channel performance analysis
+
+---
+
+### Realistic Startup Narratives
+
+The dataset includes multiple company growth profiles such as:
+
+* steady PLG growth
+* paid acquisition acceleration
+* enterprise deal lumpiness
+* seasonal B2C behavior
+* churn-and-recovery periods
+* post-capital-infusion expansion
+
+This makes the dashboards look realistic instead of random.
+
+---
+
+## Scenario Coverage
+
+The generator models a mix of startup behaviors:
+
+* **steady_plg**
+  → strong SEO/content/referral efficiency
+
+* **paid_accelerator**
+  → faster top-line growth with higher CAC pressure
+
+* **enterprise_lumpy**
+  → quarter-end expansion spikes and lower churn
+
+* **seasonal_b2c**
+  → demand seasonality and periodic swings
+
+* **churn_recovery**
+  → visible retention stress followed by stabilization
+
+* **capital_infusion**
+  → growth acceleration after operating expansion
+
+Each profile affects:
+
+* acquisition mix
+* churn patterns
+* channel performance
+* dashboard shapes
+
+---
+
+## Data Generation Methodology
+
+The dataset is generated using a structured simulation engine that combines:
+
+* company profile baselines
+* time-series growth curves
+* seasonal and event modifiers
+* channel allocation logic
+* segment-level unit economics
+
+Each generated company includes:
+
+* a coherent startup profile
+* stable recurring revenue behavior
+* plausible acquisition and churn patterns
+* measurable CAC/LTV dynamics
+
+The engine produces both:
+
+* base facts
+  and
+* derived metrics
+
+so users can either analyze directly or audit the math.
+
+---
+
+## Intended Use Cases
+
+This dataset is designed for:
+
+* EasyAnalytica demo dashboards
+* user onboarding and first-value experiences
+* SaaS analytics template packs
+* growth dashboard prototyping
+* analytics UI testing
+* internal product demos and sales motions
+
+---
+
+## Data Quality Design
+
+The dataset is engineered to include:
+
+* no broken joins
+* no blank foreign keys
+* no negative revenue or spend values
+* consistent time-series grain
+* stable metric definitions
+
+This ensures the dataset can be used immediately in dashboards without:
+
+* cleaning
+* remapping
+* formula authoring
+
+---
+
+## Limitations
+
+* Synthetic and not based on a real startup’s books
+* not intended for financial reporting or audit use
+* simplified revenue recognition and attribution assumptions
+
+---
+
+## Ethical & Compliance Notes
+
+* No real company data used
+* no customer PII
+* fully synthetic and safe for demo, research, and internal tooling use
+
+---
+
+## Version Notes
+
+**v1.0.0 – EasyAnalytica Growth Pack**
+
+* introduces a dashboard-ready SaaS metrics pack
+* includes relational CSVs instead of JSONL traces
+* adds pre-calculated business metrics
+* includes suggested dashboards and metric definitions
+
+---
+
+## Summary
+
+The EasyAnalytica Startup Growth Dataset is designed to make analytics software look useful immediately.
+
+It enables teams to:
+
+* demo dashboards faster
+* onboard users with clean data
+* showcase SaaS metrics clearly
+* reduce cleanup friction
+
+It bridges the gap between:
+
+* raw CSV imports
+  and
+* instant business insight

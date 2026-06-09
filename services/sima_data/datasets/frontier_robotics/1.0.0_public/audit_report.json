@@ -1,0 +1,38 @@
+{
+  "file_path": "data/jsonl/train.jsonl",
+  "rows": 1000,
+  "pass": true,
+  "valid_json": 1000,
+  "invalid_json": 0,
+  "invalid_schema_version": 0,
+  "missing_required_keys": 0,
+  "duplicate_episode_ids": 0,
+  "unsorted_counterfactuals": 0,
+  "trajectory_failures": 0,
+  "empty_trajectory": 0,
+  "splits": {
+    "test": 212,
+    "train": 603,
+    "validation": 185
+  },
+  "task_families": {
+    "pick_place": 247,
+    "drawer_manipulation": 245,
+    "deformable_manipulation": 269,
+    "insertion": 239
+  },
+  "robot_platforms": {
+    "ur5e_mobile": 317,
+    "aloha_bimanual": 353,
+    "franka_panda": 330
+  },
+  "difficulty_distribution": {
+    "hard": 206,
+    "easy": 338,
+    "medium": 456
+  },
+  "outcomes": {
+    "failure": 584,
+    "success": 416
+  }
+}

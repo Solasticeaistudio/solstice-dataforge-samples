@@ -1,0 +1,10 @@
+company_id,company_name,segment,avg_ltv,avg_cac,churn_rate,avg_revenue
+C001,AlphaLabs,SMB,15054.58,311.35,0.0227,406.79
+C001,AlphaLabs,Mid-Market,31687.97,476.92,0.0167,628.50
+C001,AlphaLabs,Enterprise,113771.28,1054.43,0.0099,1354.42
+C002,NorthTech,SMB,10838.85,354.72,0.0309,440.43
+C002,NorthTech,Mid-Market,21993.95,514.78,0.0245,708.13
+C002,NorthTech,Enterprise,101952.50,1244.62,0.0126,1690.42
+C003,BrightOps,SMB,9087.09,128.83,0.0144,148.66
+C003,BrightOps,Mid-Market,17689.26,179.95,0.0116,232.86
+C003,BrightOps,Enterprise,49064.40,493.17,0.0070,557.55

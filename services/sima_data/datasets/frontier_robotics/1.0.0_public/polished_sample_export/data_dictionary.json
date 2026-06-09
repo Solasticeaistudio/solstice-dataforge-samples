@@ -1,0 +1,167 @@
+[
+  {
+    "file":"episodes.json",
+    "column":"episode_id",
+    "description":"Unique identifier for the episode"
+  },
+  {
+    "file":"episodes.json",
+    "column":"task_family",
+    "description":"High-level category of the manipulation task"
+  },
+  {
+    "file":"episodes.json",
+    "column":"task_name",
+    "description":"Specific task name"
+  },
+  {
+    "file":"episodes.json",
+    "column":"difficulty",
+    "description":"Task difficulty tier (easy, medium, hard)"
+  },
+  {
+    "file":"episodes.json",
+    "column":"split",
+    "description":"Dataset split (train, val, test)"
+  },
+  {
+    "file":"episodes.json",
+    "column":"success",
+    "description":"Whether the episode was ultimately successful"
+  },
+  {
+    "file":"episodes.json",
+    "column":"robot_id",
+    "description":"Foreign key to robots.json"
+  },
+  {
+    "file":"metrics.json",
+    "column":"episode_id",
+    "description":"Foreign key to episodes.json"
+  },
+  {
+    "file":"metrics.json",
+    "column":"success",
+    "description":"Episode success flag"
+  },
+  {
+    "file":"metrics.json",
+    "column":"progress_final",
+    "description":"Final task progress fraction (0.0 to 1.0)"
+  },
+  {
+    "file":"metrics.json",
+    "column":"pose_error_final_m",
+    "description":"Final end-effector pose error in meters"
+  },
+  {
+    "file":"metrics.json",
+    "column":"path_efficiency",
+    "description":"Ratio of optimal path length to actual path length"
+  },
+  {
+    "file":"metrics.json",
+    "column":"grasp_stability_final",
+    "description":"Grasp stability score at termination"
+  },
+  {
+    "file":"metrics.json",
+    "column":"recovery_count",
+    "description":"Number of recovery behaviors triggered"
+  },
+  {
+    "file":"metrics.json",
+    "column":"collision_free",
+    "description":"Whether the trajectory was completely collision-free"
+  },
+  {
+    "file":"metrics.json",
+    "column":"failure_reason",
+    "description":"Reason for failure, if applicable"
+  },
+  {
+    "file":"robots.json",
+    "column":"robot_id",
+    "description":"Unique identifier for the robot configuration"
+  },
+  {
+    "file":"robots.json",
+    "column":"platform",
+    "description":"Robot platform name"
+  },
+  {
+    "file":"robots.json",
+    "column":"embodiment",
+    "description":"Physical embodiment type (e.g. single_arm, bimanual)"
+  },
+  {
+    "file":"robots.json",
+    "column":"control_mode",
+    "description":"Action space control mode"
+  },
+  {
+    "file":"robots.json",
+    "column":"gripper",
+    "description":"Gripper type"
+  },
+  {
+    "file":"robots.json",
+    "column":"sensors",
+    "description":"List of available sensor modalities"
+  },
+  {
+    "file":"robots.json",
+    "column":"dof",
+    "description":"Degrees of freedom"
+  },
+  {
+    "file":"instructions.json",
+    "column":"episode_id",
+    "description":"Foreign key to episodes.json"
+  },
+  {
+    "file":"instructions.json",
+    "column":"language",
+    "description":"Natural language instruction for the policy"
+  },
+  {
+    "file":"instructions.json",
+    "column":"subgoals",
+    "description":"List of sequential subgoals to complete the task"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"episode_id",
+    "description":"Foreign key to episodes.json"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"phenotype",
+    "description":"MCTS reasoning phenotype \/ style"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"genes",
+    "description":"Specific heuristic weights used by the planner"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"selected_plan",
+    "description":"The high-level plan sequence selected"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"best_path",
+    "description":"The best MCTS path found"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"anomaly_flags",
+    "description":"Any anomalies detected during planning"
+  },
+  {
+    "file":"reasoning_traces.json",
+    "column":"gene_signature",
+    "description":"Hash signature of the reasoning genes"
+  }
+]

@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.venv/
+dist/
+build/
+*.egg-info/
+services/sima_data/jobs/
+services/sima_data/archive/
+*.db
+*.sqlite
+*.sqlite3
+*.zip

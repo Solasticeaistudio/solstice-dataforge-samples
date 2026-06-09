@@ -1,0 +1,124 @@
+language,subgoals
+Pick up the green block and place it in the staging tray.,"['Acquire green_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in staging_tray']"
+"Open the drawer, retrieve the screwdriver, and place it in the fold zone.","['Acquire screwdriver'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in fold_zone']"
+"Open the drawer, retrieve the screwdriver, and place it in the assembly fixture.","['Acquire screwdriver'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in assembly_fixture']"
+Fold the small towel neatly in half on the fold zone.,"['Acquire small_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in fold_zone']"
+Pick up the blue block and place it in the staging tray.,"['Acquire blue_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in staging_tray']"
+Pick up the green block and place it in the right bin.,"['Acquire green_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in right_bin']"
+Fold the dish towel neatly in half on the fold zone.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in fold_zone']"
+Pick up the red block and place it in the fold zone.,"['Acquire red_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in fold_zone']"
+Insert the steel peg into the left bin with precise alignment.,"['Acquire steel_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in left_bin']"
+Pick up the green block and place it in the staging tray.,"['Acquire green_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in staging_tray']"
+Fold the microfiber cloth neatly in half on the left bin.,"['Acquire microfiber_cloth'
+ 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in left_bin']"
+"Open the drawer, retrieve the tape roll, and place it in the right bin.","['Acquire tape_roll' 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in right_bin']"
+"Open the drawer, retrieve the tape roll, and place it in the fold zone.","['Acquire tape_roll' 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in fold_zone']"
+Fold the dish towel neatly in half on the right bin.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in right_bin']"
+"Open the drawer, retrieve the usb adapter, and place it in the right bin.","['Acquire usb_adapter'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in right_bin']"
+Insert the steel peg into the left bin with precise alignment.,"['Acquire steel_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in left_bin']"
+Pick up the yellow block and place it in the left bin.,"['Acquire yellow_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in left_bin']"
+Pick up the green block and place it in the fold zone.,"['Acquire green_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in fold_zone']"
+Fold the dish towel neatly in half on the right bin.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in right_bin']"
+Pick up the blue block and place it in the staging tray.,"['Acquire blue_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in staging_tray']"
+Fold the small towel neatly in half on the left bin.,"['Acquire small_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in left_bin']"
+Fold the microfiber cloth neatly in half on the assembly fixture.,"['Acquire microfiber_cloth'
+ 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in assembly_fixture']"
+Fold the microfiber cloth neatly in half on the right bin.,"['Acquire microfiber_cloth'
+ 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in right_bin']"
+Pick up the blue block and place it in the left bin.,"['Acquire blue_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in left_bin']"
+Insert the plastic peg into the staging tray with precise alignment.,"['Acquire plastic_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in staging_tray']"
+Fold the dish towel neatly in half on the staging tray.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in staging_tray']"
+Pick up the yellow block and place it in the fold zone.,"['Acquire yellow_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in fold_zone']"
+"Open the drawer, retrieve the spoon, and place it in the assembly fixture.","['Acquire spoon' 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in assembly_fixture']"
+"Open the drawer, retrieve the spoon, and place it in the assembly fixture.","['Acquire spoon' 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in assembly_fixture']"
+Insert the steel peg into the left bin with precise alignment.,"['Acquire steel_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in left_bin']"
+"Open the drawer, retrieve the usb adapter, and place it in the left bin.","['Acquire usb_adapter'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in left_bin']"
+Fold the small towel neatly in half on the left bin.,"['Acquire small_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in left_bin']"
+Insert the steel peg into the fold zone with precise alignment.,"['Acquire steel_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in fold_zone']"
+"Open the drawer, retrieve the screwdriver, and place it in the staging tray.","['Acquire screwdriver'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in staging_tray']"
+Pick up the yellow block and place it in the right bin.,"['Acquire yellow_block' 'Stabilize manipulation in tabletop_bin_sorting'
+ 'Complete terminal action in right_bin']"
+"Open the drawer, retrieve the tape roll, and place it in the left bin.","['Acquire tape_roll' 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in left_bin']"
+Fold the small towel neatly in half on the fold zone.,"['Acquire small_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in fold_zone']"
+"Open the drawer, retrieve the screwdriver, and place it in the staging tray.","['Acquire screwdriver'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in staging_tray']"
+Insert the steel peg into the right bin with precise alignment.,"['Acquire steel_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in right_bin']"
+Insert the keyed peg into the right bin with precise alignment.,"['Acquire keyed_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in right_bin']"
+Fold the dish towel neatly in half on the left bin.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in left_bin']"
+"Open the drawer, retrieve the screwdriver, and place it in the staging tray.","['Acquire screwdriver'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in staging_tray']"
+Insert the steel peg into the left bin with precise alignment.,"['Acquire steel_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in left_bin']"
+Fold the dish towel neatly in half on the assembly fixture.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in assembly_fixture']"
+Fold the microfiber cloth neatly in half on the assembly fixture.,"['Acquire microfiber_cloth'
+ 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in assembly_fixture']"
+Fold the microfiber cloth neatly in half on the fold zone.,"['Acquire microfiber_cloth'
+ 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in fold_zone']"
+Fold the dish towel neatly in half on the staging tray.,"['Acquire dish_towel' 'Stabilize manipulation in laundry_folding_station'
+ 'Complete terminal action in staging_tray']"
+Insert the plastic peg into the staging tray with precise alignment.,"['Acquire plastic_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in staging_tray']"
+Insert the keyed peg into the fold zone with precise alignment.,"['Acquire keyed_peg'
+ 'Stabilize manipulation in precision_insertion_workcell'
+ 'Complete terminal action in fold_zone']"
+"Open the drawer, retrieve the screwdriver, and place it in the fold zone.","['Acquire screwdriver'
+ 'Stabilize manipulation in kitchen_drawer_retrieval'
+ 'Complete terminal action in fold_zone']"

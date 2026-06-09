@@ -1,0 +1,53 @@
+{
+  "pack_name": "frontier_robotics_pack",
+  "schema_version": "1.0.0-frontier-robotics",
+  "seed": 2026,
+  "row_count": 1000,
+  "output_dir": ".",
+  "parquet_written": true,
+  "parquet_error": null,
+  "flight_recorder_events": 1000,
+  "dna_stats": {
+    "traces_added": 1000,
+    "archetypes": 64,
+    "deltas": 936,
+    "outcomes_recorded": 1000,
+    "total_traces": 1000,
+    "compression_ratio": 9.858044164037855,
+    "outcome_distribution": {
+      "failure": 662,
+      "poor": 338
+    },
+    "unique_fingerprints": 106,
+    "phenotypes_identified": 4
+  },
+  "coverage": {
+    "robot_platforms": [
+      "aloha_bimanual",
+      "franka_panda",
+      "ur5e_mobile"
+    ],
+    "task_families": [
+      "deformable_manipulation",
+      "drawer_manipulation",
+      "insertion",
+      "pick_place"
+    ],
+    "difficulty_tiers": [
+      "easy",
+      "hard",
+      "medium"
+    ],
+    "modalities": [
+      "base_pose",
+      "depth",
+      "ee_pose",
+      "gripper_state",
+      "joint_state",
+      "lidar",
+      "rgb",
+      "tactile_proxy",
+      "wrist_rgb"
+    ]
+  }
+}

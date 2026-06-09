@@ -1,0 +1,4502 @@
+[
+  {
+    "episode_id":"SIMA-ROBO-000000",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000001",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000002",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000003",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000004",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000005",
+    "language":"Pick up the green block and place it in the right bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000006",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000007",
+    "language":"Pick up the red block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000008",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000009",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000010",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000011",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000012",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000013",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000014",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the right bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000015",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000016",
+    "language":"Pick up the yellow block and place it in the left bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000017",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000018",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000019",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000020",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000021",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000022",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000023",
+    "language":"Pick up the blue block and place it in the left bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000024",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000025",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000026",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000027",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000028",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000029",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000030",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000031",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000032",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000033",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000034",
+    "language":"Pick up the yellow block and place it in the right bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000035",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000036",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000037",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000038",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000039",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000040",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000041",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000042",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000043",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000044",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000045",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000046",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000047",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000048",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000049",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000050",
+    "language":"Open the drawer, retrieve the spoon, and place it in the left bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000051",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000052",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000053",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000054",
+    "language":"Pick up the blue block and place it in the left bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000055",
+    "language":"Pick up the red block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000056",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000057",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000058",
+    "language":"Insert the keyed peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000059",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000060",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000061",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000062",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000063",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000064",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000065",
+    "language":"Pick up the blue block and place it in the left bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000066",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000067",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000068",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000069",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000070",
+    "language":"Insert the plastic peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000071",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000072",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000073",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000074",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000075",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000076",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000077",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000078",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000079",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000080",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000081",
+    "language":"Pick up the blue block and place it in the right bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000082",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000083",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000084",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000085",
+    "language":"Pick up the blue block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000086",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000087",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000088",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000089",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000090",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the right bin.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000091",
+    "language":"Open the drawer, retrieve the spoon, and place it in the left bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000092",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the right bin.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000093",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000094",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000095",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000096",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000097",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000098",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000099",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000100",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000101",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000102",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the left bin.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000103",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000104",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000105",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000106",
+    "language":"Insert the plastic peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000107",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000108",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000109",
+    "language":"Pick up the yellow block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000110",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the right bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000111",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000112",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000113",
+    "language":"Fold the small towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000114",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000115",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000116",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000117",
+    "language":"Open the drawer, retrieve the spoon, and place it in the right bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000118",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000119",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000120",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000121",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000122",
+    "language":"Insert the keyed peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000123",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000124",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000125",
+    "language":"Pick up the yellow block and place it in the left bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000126",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000127",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000128",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000129",
+    "language":"Pick up the yellow block and place it in the left bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000130",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000131",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000132",
+    "language":"Pick up the green block and place it in the left bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000133",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000134",
+    "language":"Pick up the red block and place it in the left bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000135",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000136",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000137",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000138",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000139",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000140",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000141",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000142",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000143",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000144",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000145",
+    "language":"Fold the small towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000146",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000147",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000148",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000149",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000150",
+    "language":"Pick up the red block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000151",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000152",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000153",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000154",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000155",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000156",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000157",
+    "language":"Fold the small towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000158",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000159",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000160",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000161",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000162",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000163",
+    "language":"Pick up the blue block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000164",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000165",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the right bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000166",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000167",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000168",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000169",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000170",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000171",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000172",
+    "language":"Pick up the yellow block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000173",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000174",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000175",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000176",
+    "language":"Pick up the blue block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000177",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000178",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000179",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000180",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000181",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000182",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000183",
+    "language":"Pick up the red block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000184",
+    "language":"Insert the keyed peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000185",
+    "language":"Pick up the yellow block and place it in the right bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000186",
+    "language":"Open the drawer, retrieve the spoon, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000187",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000188",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000189",
+    "language":"Pick up the yellow block and place it in the right bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000190",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000191",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000192",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000193",
+    "language":"Fold the small towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000194",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000195",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000196",
+    "language":"Insert the plastic peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000197",
+    "language":"Fold the small towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000198",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000199",
+    "language":"Open the drawer, retrieve the spoon, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000200",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000201",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000202",
+    "language":"Insert the plastic peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000203",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000204",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000205",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000206",
+    "language":"Pick up the green block and place it in the left bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000207",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000208",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000209",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000210",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000211",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000212",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000213",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000214",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000215",
+    "language":"Open the drawer, retrieve the spoon, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000216",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000217",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000218",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000219",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000220",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000221",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000222",
+    "language":"Pick up the green block and place it in the left bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000223",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000224",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000225",
+    "language":"Insert the keyed peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000226",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000227",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000228",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000229",
+    "language":"Insert the keyed peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000230",
+    "language":"Pick up the yellow block and place it in the right bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000231",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000232",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000233",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000234",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000235",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000236",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000237",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000238",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000239",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000240",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000241",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000242",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000243",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000244",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000245",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000246",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000247",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000248",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000249",
+    "language":"Pick up the red block and place it in the left bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000250",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000251",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000252",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000253",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000254",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000255",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000256",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000257",
+    "language":"Pick up the green block and place it in the right bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000258",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000259",
+    "language":"Open the drawer, retrieve the spoon, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000260",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000261",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000262",
+    "language":"Pick up the blue block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000263",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000264",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000265",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000266",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000267",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000268",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000269",
+    "language":"Pick up the green block and place it in the left bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000270",
+    "language":"Insert the plastic peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000271",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000272",
+    "language":"Open the drawer, retrieve the spoon, and place it in the right bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000273",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000274",
+    "language":"Insert the plastic peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000275",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000276",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000277",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000278",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000279",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000280",
+    "language":"Pick up the red block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000281",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000282",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000283",
+    "language":"Pick up the green block and place it in the right bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000284",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000285",
+    "language":"Pick up the green block and place it in the right bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000286",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000287",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000288",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000289",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000290",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000291",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000292",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000293",
+    "language":"Pick up the yellow block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000294",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the right bin.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000295",
+    "language":"Pick up the red block and place it in the left bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000296",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000297",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000298",
+    "language":"Pick up the blue block and place it in the left bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000299",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000300",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000301",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000302",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000303",
+    "language":"Fold the small towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000304",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000305",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000306",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000307",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000308",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000309",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000310",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000311",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000312",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000313",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000314",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000315",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000316",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the left bin.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000317",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000318",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000319",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000320",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000321",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000322",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000323",
+    "language":"Pick up the red block and place it in the left bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000324",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000325",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the right bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000326",
+    "language":"Pick up the yellow block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000327",
+    "language":"Insert the keyed peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000328",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000329",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000330",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000331",
+    "language":"Pick up the blue block and place it in the right bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000332",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000333",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000334",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000335",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000336",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000337",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000338",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000339",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000340",
+    "language":"Pick up the red block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000341",
+    "language":"Fold the small towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000342",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000343",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000344",
+    "language":"Fold the small towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000345",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the right bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000346",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000347",
+    "language":"Fold the microfiber cloth neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000348",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000349",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000350",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000351",
+    "language":"Pick up the red block and place it in the left bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000352",
+    "language":"Pick up the blue block and place it in the right bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000353",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000354",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000355",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000356",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000357",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000358",
+    "language":"Fold the small towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000359",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000360",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000361",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000362",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000363",
+    "language":"Open the drawer, retrieve the spoon, and place it in the left bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000364",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000365",
+    "language":"Pick up the green block and place it in the right bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000366",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000367",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000368",
+    "language":"Open the drawer, retrieve the spoon, and place it in the right bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000369",
+    "language":"Pick up the blue block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000370",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000371",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000372",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000373",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000374",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000375",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000376",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000377",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000378",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000379",
+    "language":"Insert the keyed peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000380",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000381",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000382",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000383",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000384",
+    "language":"Pick up the red block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000385",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000386",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000387",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000388",
+    "language":"Pick up the green block and place it in the left bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000389",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000390",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000391",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000392",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000393",
+    "language":"Pick up the red block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000394",
+    "language":"Pick up the yellow block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000395",
+    "language":"Insert the keyed peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000396",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000397",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000398",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000399",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000400",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000401",
+    "language":"Insert the plastic peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000402",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000403",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000404",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000405",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000406",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000407",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000408",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the left bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000409",
+    "language":"Fold the dish towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000410",
+    "language":"Pick up the red block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000411",
+    "language":"Insert the keyed peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000412",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the right bin.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000413",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000414",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000415",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000416",
+    "language":"Pick up the yellow block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000417",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000418",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000419",
+    "language":"Pick up the yellow block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000420",
+    "language":"Insert the keyed peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000421",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000422",
+    "language":"Fold the microfiber cloth neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000423",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000424",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000425",
+    "language":"Pick up the blue block and place it in the left bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000426",
+    "language":"Pick up the yellow block and place it in the left bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000427",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000428",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000429",
+    "language":"Pick up the green block and place it in the left bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000430",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000431",
+    "language":"Fold the small towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000432",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000433",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000434",
+    "language":"Insert the steel peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000435",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000436",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000437",
+    "language":"Fold the dish towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000438",
+    "language":"Fold the microfiber cloth neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000439",
+    "language":"Pick up the green block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000440",
+    "language":"Open the drawer, retrieve the spoon, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000441",
+    "language":"Fold the dish towel neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000442",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000443",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000444",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000445",
+    "language":"Insert the steel peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000446",
+    "language":"Pick up the green block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000447",
+    "language":"Pick up the blue block and place it in the right bin.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000448",
+    "language":"Insert the plastic peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000449",
+    "language":"Pick up the yellow block and place it in the left bin.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000450",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000451",
+    "language":"Insert the plastic peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000452",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000453",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000454",
+    "language":"Insert the keyed peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000455",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000456",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000457",
+    "language":"Fold the small towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000458",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000459",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000460",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000461",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000462",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000463",
+    "language":"Pick up the green block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000464",
+    "language":"Open the drawer, retrieve the tape roll, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire tape_roll",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000465",
+    "language":"Pick up the red block and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000466",
+    "language":"Fold the microfiber cloth neatly in half on the right bin.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000467",
+    "language":"Fold the dish towel neatly in half on the assembly fixture.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000468",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000469",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000470",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000471",
+    "language":"Insert the steel peg into the fold zone with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000472",
+    "language":"Pick up the red block and place it in the right bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000473",
+    "language":"Insert the steel peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000474",
+    "language":"Pick up the red block and place it in the left bin.",
+    "subgoals":[
+      "Acquire red_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000475",
+    "language":"Fold the small towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000476",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000477",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the left bin.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000478",
+    "language":"Fold the dish towel neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire dish_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000479",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000480",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000481",
+    "language":"Fold the small towel neatly in half on the staging tray.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000482",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000483",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the staging tray.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000484",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000485",
+    "language":"Open the drawer, retrieve the screwdriver, and place it in the right bin.",
+    "subgoals":[
+      "Acquire screwdriver",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000486",
+    "language":"Insert the keyed peg into the right bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000487",
+    "language":"Open the drawer, retrieve the spoon, and place it in the left bin.",
+    "subgoals":[
+      "Acquire spoon",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000488",
+    "language":"Insert the steel peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire steel_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000489",
+    "language":"Insert the plastic peg into the staging tray with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000490",
+    "language":"Pick up the green block and place it in the right bin.",
+    "subgoals":[
+      "Acquire green_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in right_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000491",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000492",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the assembly fixture.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000493",
+    "language":"Fold the microfiber cloth neatly in half on the fold zone.",
+    "subgoals":[
+      "Acquire microfiber_cloth",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000494",
+    "language":"Insert the plastic peg into the assembly fixture with precise alignment.",
+    "subgoals":[
+      "Acquire plastic_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in assembly_fixture"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000495",
+    "language":"Pick up the blue block and place it in the staging tray.",
+    "subgoals":[
+      "Acquire blue_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in staging_tray"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000496",
+    "language":"Pick up the yellow block and place it in the fold zone.",
+    "subgoals":[
+      "Acquire yellow_block",
+      "Stabilize manipulation in tabletop_bin_sorting",
+      "Complete terminal action in fold_zone"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000497",
+    "language":"Insert the keyed peg into the left bin with precise alignment.",
+    "subgoals":[
+      "Acquire keyed_peg",
+      "Stabilize manipulation in precision_insertion_workcell",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000498",
+    "language":"Fold the small towel neatly in half on the left bin.",
+    "subgoals":[
+      "Acquire small_towel",
+      "Stabilize manipulation in laundry_folding_station",
+      "Complete terminal action in left_bin"
+    ]
+  },
+  {
+    "episode_id":"SIMA-ROBO-000499",
+    "language":"Open the drawer, retrieve the usb adapter, and place it in the fold zone.",
+    "subgoals":[
+      "Acquire usb_adapter",
+      "Stabilize manipulation in kitchen_drawer_retrieval",
+      "Complete terminal action in fold_zone"
+    ]
+  }
+]

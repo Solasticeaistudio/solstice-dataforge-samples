@@ -1,0 +1,159 @@
+## Primary Use Cases
+
+### 1. Instant Demo Dashboards
+
+Analytics products often struggle to show value when users do not have clean sample data.
+
+This dataset provides:
+
+* structured SaaS growth metrics
+* pre-joined CSV tables
+* chart-ready time-series data
+
+Use this to:
+
+* power instant product demos
+* showcase dashboard quality
+* make EasyAnalytica useful on first import
+
+---
+
+### 2. User Onboarding & First-Value Experience
+
+New users often arrive with messy spreadsheets or no data at all.
+
+This dataset gives them:
+
+* a realistic SaaS business model
+* clear relationships between tables
+* pre-calculated key metrics
+
+Use this to:
+
+* reduce onboarding friction
+* provide a safe starter dataset
+* help users understand what “good data” looks like
+
+---
+
+### 3. SaaS Metrics Dashboard Templates
+
+Many users want dashboards but do not know how to structure their data model.
+
+This dataset includes:
+
+* revenue and MRR trends
+* CAC and LTV metrics
+* channel performance
+* customer growth and churn
+
+Use this to:
+
+* build SaaS dashboard templates
+* demonstrate best-practice chart design
+* create reusable analytics packs
+
+---
+
+### 4. Product Showcase & Sales Enablement
+
+A strong sample dataset helps analytics products sell themselves.
+
+This dataset enables:
+
+* polished internal demos
+* investor or customer-facing walkthroughs
+* feature showcases using realistic startup scenarios
+
+Use this to:
+
+* support sales conversations
+* highlight dashboarding speed
+* show how EasyAnalytica handles business metrics
+
+---
+
+### 5. Analytics Workflow Testing
+
+Dashboard products need realistic data to test imports, joins, filters, and chart behavior.
+
+This dataset provides:
+
+* multiple fact and dimension tables
+* stable IDs and relationships
+* time-series volume with realistic variation
+
+Use this to:
+
+* validate import flows
+* test joins and filters
+* benchmark dashboard responsiveness
+
+---
+
+### 6. Startup & Growth Analytics Education
+
+Founders, operators, and analysts often need practice data to learn SaaS metrics.
+
+This dataset provides:
+
+* CAC
+* LTV
+* churn rate
+* channel conversion performance
+
+Use this to:
+
+* teach startup analytics
+* explain business metrics
+* prototype decision-making dashboards
+
+---
+
+### 7. Customer Success & Retention Analysis
+
+Understanding customer health is a core business use case.
+
+This dataset models:
+
+* new customer acquisition
+* churn events
+* active customer growth
+* segment-level economics
+
+Use this to:
+
+* analyze retention trends
+* compare growth profiles
+* build customer health dashboards
+
+---
+
+### 8. Marketing Performance & Attribution Analysis
+
+Teams need clean channel data to compare acquisition efficiency.
+
+This dataset includes:
+
+* impressions
+* clicks
+* conversions
+* cost
+* revenue generated
+
+Use this to:
+
+* compare marketing channels
+* visualize efficiency trends
+* explore attribution-style dashboards
+
+---
+
+## Summary
+
+This dataset enables EasyAnalytica and similar tools to:
+
+* show value immediately
+* reduce cleanup work
+* accelerate dashboard creation
+* provide a credible SaaS analytics experience out of the box
